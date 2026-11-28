@@ -1,0 +1,18 @@
+{
+  "appId": "com.ejemplo.mimascota",
+  "appName": "Mi Mascota",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#FAF6F0",
+    "allowMixedContent": false,
+    "captureInput": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#FAF6F0",
+      "showSpinner": false
+    }
+  }
+}

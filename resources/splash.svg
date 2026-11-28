@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2732 2732" width="2732" height="2732">
+  <rect width="2732" height="2732" fill="#FAF6F0"/>
+  <path d="M 960 1240 C 960 990, 1140 830, 1366 830 C 1592 830, 1772 990, 1772 1240 C 1772 1490, 1592 1640, 1366 1640 C 1140 1640, 960 1490, 960 1240 Z" fill="#F3E7D8"/>
+  <g transform="translate(1056, 910) scale(0.605)">
+    <path d="M 270 430 C 235 310, 225 220, 255 190 C 295 215, 370 280, 425 340 Z" fill="#E79A4C" stroke="#4C3222" stroke-width="24" stroke-linejoin="round"/>
+    <path d="M 754 430 C 789 310, 799 220, 769 190 C 729 215, 654 280, 599 340 Z" fill="#E79A4C" stroke="#4C3222" stroke-width="24" stroke-linejoin="round"/>
+    <path d="M 335 345 C 430 315, 594 315, 689 345 C 755 395, 795 470, 815 535 C 785 555, 755 562, 735 565 C 765 595, 780 625, 765 650 C 715 655, 685 645, 660 660 C 605 745, 555 775, 512 775 C 469 775, 419 745, 364 660 C 339 645, 309 655, 259 650 C 244 625, 259 595, 289 565 C 269 562, 239 555, 209 535 C 229 470, 269 395, 335 345 Z" fill="#E79A4C" stroke="#4C3222" stroke-width="24" stroke-linejoin="round"/>
+    <path d="M 385 585 C 425 545, 599 545, 639 585 C 655 645, 595 735, 512 735 C 429 735, 369 645, 385 585 Z" fill="#FFF6EC"/>
+    <path d="M 365 495 C 385 462, 435 462, 452 498 C 435 528, 385 528, 365 495 Z" fill="#3A5F4B" stroke="#4C3222" stroke-width="14"/>
+    <path d="M 659 495 C 639 462, 589 462, 572 498 C 589 528, 639 528, 659 495 Z" fill="#3A5F4B" stroke="#4C3222" stroke-width="14"/>
+    <path d="M 488 572 C 502 565, 522 565, 536 572 C 532 590, 518 602, 512 602 C 506 602, 492 590, 488 572 Z" fill="#E37383"/>
+    <path d="M 455 628 C 478 652, 502 642, 512 620 C 522 642, 546 652, 569 628" fill="none" stroke="#4C3222" stroke-width="18" stroke-linecap="round"/>
+  </g>
+  <text x="1366" y="1770" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="94" font-weight="800" fill="#3D2B22">
+    Mi Mascota
+  </text>
+</svg>
